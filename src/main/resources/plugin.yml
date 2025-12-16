@@ -1,0 +1,22 @@
+name: ForgivingVoid
+version: '${project.version}'
+main: org.achymake.forgivingvoid.ForgivingVoid
+api-version: '1.21'
+prefix: '${project.name}'
+load: STARTUP
+author: AchyMake
+description: '${project.description}'
+website: '${project.url}'
+commands:
+  forgivingvoid:
+    description: main command
+    permission: forgivingvoid.commands.forgivingvoid
+    aliases:
+      - fv
+permissions:
+  forgivingvoid.commands.forgivingvoid:
+    default: op
+    description: main command
+  forgivingvoid.event.join.update:
+    default: op
+    description: gets update on join

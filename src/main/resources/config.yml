@@ -1,0 +1,16 @@
+notify-update: true
+worlds:
+  # which world is it allowed for forgiving voids
+  - world
+  - world_nether
+  - world_the_end
+  - test
+void:
+  # overworld y teleport
+  overworld: 320
+  # nether y teleport
+  nether: 256
+  # end y teleport
+  end: 256
+  # cancel damage?
+  cancel-damage: true
