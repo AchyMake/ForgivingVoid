@@ -24,7 +24,7 @@ public class UpdateChecker {
         return getInstance().getScheduleHandler();
     }
     public String getResourceID() {
-        return "0";
+        return "130838";
     }
     public void getUpdate(Player player) {
         if (!player.hasPermission("forgivingvoid.event.join.update"))return;
